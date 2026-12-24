@@ -169,7 +169,8 @@ Clarkson was one of the reasons I became a car fan again (I was a car fan from 2
 
 ⠀
 
-![Richard Hammond](https://upload.wikimedia.org/wikipedia/commons/6/6a/Richard_Hammond_Driver_of_1961_Austin_Healey_3000_%2854847438701%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Richard_Hammond_Driver_of_1961_Austin_Healey_3000_%2854847438701%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" alt="Richard Hammond" width="300">
+
 
 ### ***The Hamster (or the blithering idiot by Clarkson)***
 
