@@ -8,50 +8,6 @@ Welcome to **CarYaps**! This is my website where I simply just post car stuff.
 
 ---
 
-![Cool car drifting](https://images.pexels.com/photos/37199142/pexels-photo-37199142.jpeg)
-
-## 🛋️🥔 Quick Navigation for Couch Potatoes
-
-- [My Links](#my-links)
-- [Credits](#credits)
-- [About](#about)
-  - [About me](#about-me)
-  - [About this Boring Site](#about-this-boring-site)
-  - [How did you build this Boring Site?](#how-did-you-build-this-boring-site)
-  - [Are you gay?](#are-you-gay)
-  - [Why did you add the previous question?](#why-did-you-add-the-previous-question)
-- [Certified Hot Takes](#certified-hot-takes)
-  - [Take 1: Citroën Berlingo](#take-1-citroen-berlingo)
-  - [Take 2: How the Urus is actually the Audi RS Q8](#take-2-how-the-urus-is-actually-the-audi-rs-q8)
-  - [Take 3: I hate Ferrari](#take-3-i-hate-ferrari)
-- [Hall of Fame](#hall-of-fame)
-  - [Jeremy Clarkson](#jeremy-clarkson)
-  - [The Hamster](#the-hamster-or-the-blithering-idiot-by-clarkson)
-  - [Chicken Banana](#chicken-banana)
-
----
-
-![A yellow Ferrari racing](https://images.pexels.com/photos/12505996/pexels-photo-12505996.jpeg)
-
-## 🔗 My Links
-- [Scratch (BubbingtonTheApple)](https://scratch.mit.edu/users/BubbingtonTheApple/)
-- [Geometry Dash (BubbingtonGMD)](https://gdbrowser.com/u/BubbingtonGMD)
-- [Github (ZioninZion91)](https://github.com/ZioninZion91)
-
-I don't have any YT, TikTok, Facebook or Twitter links because you'll see.
-
----
-
-![Cool stock cars racing](https://images.pexels.com/photos/20196376/pexels-photo-20196376.jpeg)
-
-## ©️ Credits
-
-- markdown.org for the online editor
-- github.com for hosting this website online
-- unsplash.com and pexels.com for the images I didn't put a credit on
-
----
-
 ![Cool Lambo](https://images.unsplash.com/photo-1570294646112-27ce4f174e38?q=80&w=2099&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)
 
 ## 💡 About
@@ -64,7 +20,7 @@ It's a beautiful place for OFWs—if you are living in the Philippines and want 
 
 ### About this Boring Site
 
-This is a site where I yap about cars. All of my [hot takes](#certified-hot-takes) would be controversial, yes, I am *so*, ***so*** sorry. I have strong opinions, okay?! Maybe "strong" is a strong word, I throw them around a lot. Anyways, I built this site from December 24, 2026.
+This is a site where I yap about cars. All of my [hot takes](#certified-hot-takes) would be controversial, yes, I am *so*, ***so*** sorry. I have strong opinions, okay?! Maybe "strong" is a strong word, I throw them around a lot. Anyways, I built this site within December 24, 2026. No, this ain't a Christmas website. Someone give me ideas to turn this into Christmas theme.
 
 ### How did you build this Boring Site?
 
@@ -186,8 +142,38 @@ help im running out of ideas
 
 ---
 
+![A yellow Ferrari racing](https://images.pexels.com/photos/12505996/pexels-photo-12505996.jpeg)
+
+## 🔗 My Links
+- [Scratch (BubbingtonTheApple)](https://scratch.mit.edu/users/BubbingtonTheApple/)
+- [Geometry Dash (BubbingtonGMD)](https://gdbrowser.com/u/BubbingtonGMD)
+- [Github (ZioninZion91)](https://github.com/ZioninZion91)
+
+I don't have any YT, TikTok, Facebook or Twitter links because you'll see.
+
+---
+
+![Cool stock cars racing](https://images.pexels.com/photos/20196376/pexels-photo-20196376.jpeg)
+
+## ©️ Credits
+
+- markdown.org for the online editor
+- github.com for hosting this website online
+- unsplash.com and pexels.com for the images I didn't put a credit on
+
+---
+
 ![Ferrari F40](https://images.pexels.com/photos/9113865/pexels-photo-9113865.jpeg)
 
 ## 📱 Contacts
 
 Currently, I do not have a number. But if you wanna give feedback, go to my Scratch.
+
+---
+
+![Orange Bugatti Veyron](https://images.pexels.com/photos/207268/pexels-photo-207268.jpeg)
+
+## 🔔 Updates
+
+December 24, 2026 - 1.0 - Successfully uploaded to Github!
+December 24, 2026 - 1.0.1 - Fixed some stuffies and added updates.
