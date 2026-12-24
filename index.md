@@ -175,5 +175,5 @@ Currently, I do not have a number. But if you wanna give feedback, go to my Scra
 
 ## 🔔 Updates
 
-December 24, 2026 - 1.0 - Successfully uploaded to Github!
-December 24, 2026 - 1.0.1 - Fixed some stuffies and added updates.
+- December 24, 2026 - 1.0 - Successfully uploaded to Github!
+- December 24, 2026 - 1.0.1 - Fixed some stuffies and added updates.
