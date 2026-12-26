@@ -8,6 +8,15 @@ Welcome to **CarYaps**! This is my website where I simply just post car stuff.
 
 ---
 
+## 🛋️🥔 Quick Navigation for Couch Potatoes!
+- [About](#-about)
+- [Certified Hot Takes](#-certified-hot-takes)
+- [Hall of Fame](#-hall-of-fame)
+- [My Links](#-my-links)
+- [Updates](#-updates)
+
+---
+
 <img src="https://images.unsplash.com/photo-1570294646112-27ce4f174e38?q=80&w=2099&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" width="900" height="200" alt="A Cool Revuelto">
 
 ## 💡 About
