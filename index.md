@@ -24,9 +24,6 @@ Welcome to **CarYaps**! This is my website where I simply just post car stuff.
   - [The Hamster](#the-hamster-or-the-blithering-idiot-by-clarkson)
   - [Chicken Banana](#chicken-banana)
 - [My Links](#-my-links)
-  - [Scratch](#scratch-bubbingtontheapple)
-  - [Geometry Dash](#geometry-dash-bubbigtongmd)
-  - [Github](#github-zioninzion91)
 - [Credits](#-credits)
 - [Contacts](#-contacts)
 - [Updates](#-updates)
@@ -207,3 +204,4 @@ Currently, I do not have a number. But if you wanna give feedback, go to my Scra
 - December 26, 2026 - 1.0.2 - Fixed some more stuffies. Got rid of some AI (except those images in Take 2). Someone tell me how to add a navigation and "Back to top" button please. Replaced some images to HTML tags. Apologized to dugles120 (he's my friend, he already got mad at me because I told him that my "why u bullying ur kuya" reply was a joke). Still tryna find out a way to add navigation, ik it's with tags but like it's not working during testing. Added an explanation for why I like the 296 Challenge Stradale in the first place.
 - December 26, 2026 - 1.0.2.1 - Testing... aha! Added navigations. ChatGPT, no wait, Meta AI actually, helped me make this feature.
 - December 26, 2026 - 1.0.2.2 - Still testing...
+- December 26, 2026 - 1.0.2.3 - Done testing! (maybe)
