@@ -10,9 +10,25 @@ Welcome to **CarYaps**! This is my website where I simply just post car stuff.
 
 ## 🛋️🥔 Quick Navigation for Couch Potatoes!
 - [About](#-about)
+  - [About me](#about-me)
+  - [About this Boring Site](#about-this-boring-site)
+  - [How did you build this Boring Site?](#how-did-you-build-this-boring-site)
+  - [Are you gay?](#are-you-gay)
+  - [Why did you add the previous question?](#why-did-you-add-the-previous-question)
 - [Certified Hot Takes](#-certified-hot-takes)
+  - [Take 1: Citroën Berlingo](#take-1-citroën-berlingo)
+  - [Take 2: How the Urus is actually the RS Q8](#take-2-how-the-urus-is-actually-the-rs-q8)
+  - [Take 3: I hate Ferrari](#take-3-i-hate-ferrari)
 - [Hall of Fame](#-hall-of-fame)
+  - [Jeremy Clarkson](#jeremy-clarkson)
+  - [The Hamster](#the-hamster-or-the-blithering-idiot-by-clarkson)
+  - [Chicken Banana](#chicken-banana)
 - [My Links](#-my-links)
+  - [Scratch](#scratch-bubbingtontheapple)
+  - [Geometry Dash](#geometry-dash-bubbigtongmd)
+  - [Github](#github-zioninzion91)
+- [Credits](#-credits)
+- [Contacts](#-contacts)
 - [Updates](#-updates)
 
 ---
@@ -52,7 +68,7 @@ idk ask urself lol
 ## 🔥 Certified Hot Takes
 
 ### Take 1: Citroën Berlingo
-> I like Citroën Berlingo and its cousin, the Peugeot Partner. Mainly because it was shown in the very first episode of the *Top Gear* reboot (S1E1).
+> I like the Citroën Berlingo and its cousin, the Peugeot Partner. Mainly because it was shown in the very first episode of the [Top Gear](https://en.wikipedia.org/wiki/Top_Gear_(2002_TV_series)) reboot (S1E1).
 >
 > <img src="https://i.postimg.cc/wjn1XQPX/original-68-jpg.webp" alt="Citroën Berlingo Multispace 1999 - 2000" width="300">
 >
@@ -62,7 +78,7 @@ idk ask urself lol
 >
 > I also ragebaited my classmate with this car, telling her to buy it. She got pissed every time. Sorry classmate XD
 
-### Take 2: How the Urus is actually the Audi RS Q8
+### Take 2: How the Urus is actually the RS Q8
 > Ok, so this was in one of my Scratch projects called ["HOW THE URUS IS ACTUALLY THE RS Q8!"](https://scratch.mit.edu/projects/1454037120/), and yes it's a corny project, I'm so sorry Lambo fans. I'll just show you- hollup... what's this?
 >
 > <img src="https://i.postimg.cc/xC33D06v/Screenshot-2026-12-24-161847.png" alt="dugles120 spamming me on Scratch" width="300">
@@ -149,7 +165,7 @@ Hammond, you blithering idiot. Where's the rest of the page?!
 
 ### ***Chicken Banana***
 
-help im running out of ideas
+help im running out of ideas. also i think this is the one that ate Hammond's section
 
 ---
 
@@ -189,3 +205,5 @@ Currently, I do not have a number. But if you wanna give feedback, go to my Scra
 - December 24, 2026 - 1.0 - Successfully uploaded to Github!
 - December 24, 2026 - 1.0.1 - Fixed some stuffies and added updates.
 - December 26, 2026 - 1.0.2 - Fixed some more stuffies. Got rid of some AI (except those images in Take 2). Someone tell me how to add a navigation and "Back to top" button please. Replaced some images to HTML tags. Apologized to dugles120 (he's my friend, he already got mad at me because I told him that my "why u bullying ur kuya" reply was a joke). Still tryna find out a way to add navigation, ik it's with tags but like it's not working during testing. Added an explanation for why I like the 296 Challenge Stradale in the first place.
+- December 26, 2026 - 1.0.2.1 - Testing... aha! Added navigations. ChatGPT, no wait, Meta AI actually, helped me make this feature.
+- December 26, 2026 - 1.0.2.2 - Still testing...
