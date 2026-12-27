@@ -19,6 +19,8 @@ Welcome to **CarYaps**! This is my website where I simply just post car stuff.
   - [Take 1: Citroën Berlingo](#take-1-citroën-berlingo)
   - [Take 2: How the Urus is actually the RS Q8](#take-2-how-the-urus-is-actually-the-rs-q8)
   - [Take 3: I hate Ferrari](#take-3-i-hate-ferrari)
+- [Gooner Images of the Day!](#-gooner-images-of-the-day)
+  - [December 27, 2026 - Mercedes-AMG Petronas Femboy](#december-27-2026---mercedes-amg-petronas-femboy)
 - [Hall of Fame](#-hall-of-fame)
   - [Jeremy Clarkson](#jeremy-clarkson)
   - [The Hamster](#the-hamster-or-the-blithering-idiot-by-clarkson)
@@ -137,6 +139,18 @@ idk ask urself lol
 
 ---
 
+## 🥀 Gooner Images of the Day!
+
+###### *I'm sorry.*
+
+> ### December 27, 2026 - Mercedes-AMG Petronas Femboy
+>
+> <img src="https://i.postimg.cc/B6678Hrf/Screenshot-2026-12-27-132746.png" alt="Mercedes-AMG Petronas Femboy" width="300">
+>
+> ###### Created in renderbux.com
+
+---
+
 ## 🏆 Hall of Fame
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Jeremy_Clarkson%2C_Top_Gear_Live_2012_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" alt="Jeremy Clarkson" width="300">
@@ -205,3 +219,4 @@ Currently, I do not have a number. But if you wanna give feedback, go to my Scra
 - December 26, 2026 - 1.0.2.1 - Testing... aha! Added navigations. ChatGPT, no wait, Meta AI actually, helped me make this feature.
 - December 26, 2026 - 1.0.2.2 - Still testing...
 - December 26, 2026 - 1.0.2.3 - Done testing! (maybe)
+- December 27, 2026 - 1.0.3 - Added Gooner Images of the Day! Another gag.
