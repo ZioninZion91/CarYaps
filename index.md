@@ -21,6 +21,7 @@ Welcome to **CarYaps**! This is my website where I simply just post car stuff.
   - [Take 3: I hate Ferrari](#take-3-i-hate-ferrari)
 - [Gooner Images of the Day!](#-gooner-images-of-the-day)
   - [December 27, 2026 - Mercedes-AMG Petronas Femboy](#december-27-2026---mercedes-amg-petronas-femboy)
+  - [December 28, 2026 - Scuderia Ferrari Femboy](#december-28-2026---scuderia-ferrari-femboy)
 - [Hall of Fame](#-hall-of-fame)
   - [Jeremy Clarkson](#jeremy-clarkson)
   - [The Hamster](#the-hamster-or-the-blithering-idiot-by-clarkson)
@@ -148,6 +149,12 @@ idk ask urself lol
 > <img src="https://i.postimg.cc/B6678Hrf/Screenshot-2026-12-27-132746.png" alt="Mercedes-AMG Petronas Femboy" width="300">
 >
 > ###### Created in renderbux.com
+
+> ### December 28, 2026 - Scuderia Ferrari Femboy
+> <img src="https://i.postimg.cc/jSVqxy8j/Screenshot-2026-12-27-145513.png" alt="Scuderia Ferrari Femboy" width="300">
+> ###### Also created in renderbux.com
+
+What? Funny!
 
 ---
 
