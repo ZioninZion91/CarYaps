@@ -1,7 +1,5 @@
 <img src="https://images.pexels.com/photos/169176/pexels-photo-169176.jpeg" width="900" height="200" alt="CarYaps banner">
 
-# CarYaps
-
 > *Top Gear*, but not British and explained by a 12-year-old.
 
 Welcome to **CarYaps**! This is my website where I simply just post car stuff.
@@ -226,4 +224,5 @@ Currently, I do not have a number. But if you wanna give feedback, go to my Scra
 - December 26, 2026 - 1.0.2.1 - Testing... aha! Added navigations. ChatGPT, no wait, Meta AI actually, helped me make this feature.
 - December 26, 2026 - 1.0.2.2 - Still testing...
 - December 26, 2026 - 1.0.2.3 - Done testing! (maybe)
-- December 27, 2026 - 1.0.3 - Added Gooner Images of the Day! Another gag.
+- December 27, 2026 - 1.0.3 - Added *Gooner Images of the Day!* Another gag. What? Funny!
+- December 28, 2026 - 1.0.3.0.0.0.1 - New entry for *Gooner Images of the Day!*. Fixed extra title that appeared twice. I'm trying to fix the number `1.` repeating in Take 3, but when I actually look into the index file it's normal. SOMEONE TELL ME HOW TO FIX THIS IT'S SO ANNOYING!!!
