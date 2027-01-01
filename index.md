@@ -17,7 +17,7 @@ Welcome to **CarYaps**! This is my website where I simply just post car stuff.
   - [Take 1: Citroën Berlingo](#take-1-citroën-berlingo)
   - [Take 2: How the Urus is actually the RS Q8](#take-2-how-the-urus-is-actually-the-rs-q8)
   - [Take 3: I hate Ferrari](#take-3-i-hate-ferrari)
-- [News](#-news]
+- [News](#-news)
   - [December 30, 2026 - Birthday](#december-30-2026---birthday)
   - [January 1, 2027 - New Year](#january-1-2027---new-year)
 - [Gooner Images of the Day!](#-gooner-images-of-the-day)
